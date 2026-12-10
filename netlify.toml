@@ -6,6 +6,7 @@
   HUGO_VERSION = "0.119.0"
   HUGO_ENABLEGITINFO = "true"
   HUGO_EXTENDED = "true"
+  NODE_VERSION = "22"
 
 [context.production.environment]
   HUGO_ENV = "production"
